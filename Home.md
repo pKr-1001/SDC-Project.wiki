@@ -1,9 +1,9 @@
 Welcome to the SDC-Project wiki!
 
-## Strategis for scaling servers
+# Strategis for scaling servers
 
-# Vertical Scaling
+## Vertical Scaling
 
 
 
-# Horizontal Scaling
+## Horizontal Scaling
